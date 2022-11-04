@@ -13,3 +13,12 @@ Un Framework es un marco de trabajo formado por un conjunto de herramientas, lib
 - Para crear sitios web (Complejos) de forma rapida y sencilla
 - Hay tareas que son repetitivas, pesadas y comunes en el momento de crear deferentes sitios web, django viene a facilitar la realizacion de estas tareas.
 - Hay codigos que podemos reutilizar de un sitio web a otro, Django tambien nos permite esta reutilizacion de forma sencilla.
+
+## Características
+Un mapeador objeto-relacional.
+Aplicaciones "enchufables" que pueden instalarse en cualquier página gestionada con Django.
+Una API de base de datos robusta.
+Un sistema incorporado de "vistas genéricas" que ahorra tener que escribir la lógica de ciertas tareas comunes.
+Un sistema extensible de plantillas basado en etiquetas, con herencia de plantillas.
+Un despachador de URLs basado en expresiones regulares.
+Soporte de internacionalización, incluyendo traducciones incorporadas de la interfaz de administración.
